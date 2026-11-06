@@ -20,7 +20,7 @@ AI-based support systems that better reflect the complexity of clinical decision
 and provide more reliable assistance in medical image analysis.
 
 
----
+
 ## Knowledge-Informed Deep Learning for Robust Ultrasound Image Analysis
 
 Ultrasound imaging provides valuable information for medical diagnosis and intervention, 
