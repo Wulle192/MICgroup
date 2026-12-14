@@ -34,13 +34,13 @@ If there are no open topics available that fit your knowledge or interests, plea
 | Deep Representation Learning of Vascular Appearance for Prior-Informed Stenosis identification | Thesis | Bachelor | 2026 |
 | Out-of-Distribution Stenosis Detection in Digital Subtraction Angiography | Thesis | Master | 2026 |
 | Inter-Observer Variability-Aware Stenosis Detection in Digital Subtraction Angiography | Assistant | Master | 2026 |
-| Data Domain Transfer from Stenotic to Healthy Digital Subtraction Angiography | Thesis | Master | 2026 |
 
 
 ## Finished
 
 | Title | Type | Level | Year |
 |------|------|------|------|
+| Data Domain Transfer from Stenotic to Healthy Digital Subtraction Angiography | Thesis | Master | 2026 |
 | Uncertainty-Aware Stenoses Segmentation in Digital Subtraction Angiography | Thesis | Bachelor | 2026 |
 | Transfer Learning from Marine Sonar to Medical Ultrasound Imaging | Thesis | Bachelor | 2026 |
 | Analyse von Transfer Learning zwischen Medizinischen Ultraschall- und Sonarbilddaten | Thesis | Bachelor | 2026 |
